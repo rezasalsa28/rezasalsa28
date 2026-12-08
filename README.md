@@ -56,21 +56,7 @@
 
 ---
 
-<div align="center">
-  <h3>✨ ─── 🚀 Featured Projects ─── ✨</h3>
-</div>
 
-#### 🥐 [YN_BAKERY](https://github.com/rezasalsa28/YN_BAKERY)
-A bakery e-commerce web application built with Laravel. Includes product management and customer-facing pages.  
-**Tech:** `Laravel` `PHP` `MySQL` `Blade`
-
-#### 🏢 [Biro Jasa Kimura](https://github.com/rezasalsa28)
-A collaborative service management web application with role-based dashboards and service request management.  
-**Tech:** `Laravel` `PHP` `MySQL` `Blade`
-
-#### ⛺ [CampRent](https://github.com/rezasalsa28)
-An outdoor equipment rental management application developed as a Laravel project.  
-**Tech:** `Laravel` `PHP` `MySQL`
 
 ---
 
