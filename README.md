@@ -1,22 +1,34 @@
 <div align="center">
   <img src="./banner%20git%20reza.png" alt="Reza Salsa Banner" width="100%" />
 
-  <h1>Hello i'm zaza 👋</h1>
-  <h3>Informatics Management Student | Laravel Developer | UI/UX & Frontend Enthusiast</h3>
+  <br/><br/>
 
- 
+  <!-- Judul Besar dengan Font Estetik & Gradasi Warna Senada Banner -->
+  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=800&size=36&duration=3000&pause=1000&color=FDBA74&center=true&vCenter=true&width=600&height=65&lines=Hello%2C+I'm+Zaza+%F0%9F%91%8B" alt="Hello, I'm Zaza" />
+
+  <h3>Informatics Management Student | Laravel Developer | UI/UX & Frontend Enthusiast</h3>
+</div>
 
 ---
 
 <div align="center">
   <h3>✨ ─── 👨‍💻 About Me ─── ✨</h3>
-</div>
 
- 🎓 **Education:** Informatics Management Student at Politeknik Negeri Padang
- 💻 **Focus:** Interested in Laravel and Frontend Development
- 🎨 **Design:** Interested in UI/UX Design
- 🌱 **Growth:** Currently improving my web development skills
- 🤝 **Collaboration:** Open to collaboration and learning opportunities
+  <!-- Blok Poin di Tengah dengan Perataan Kiri yang Rapi -->
+  <table>
+    <tr>
+      <td align="left">
+        <ul>
+          <li>🎓 <b>Education:</b> Informatics Management Student at Politeknik Negeri Padang</li>
+          <li>💻 <b>Focus:</b> Interested in Laravel and Frontend Development</li>
+          <li>🎨 <b>Design:</b> Interested in UI/UX Design</li>
+          <li>🌱 <b>Growth:</b> Currently improving my web development skills</li>
+          <li>🤝 <b>Collaboration:</b> Open to collaboration and learning opportunities</li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ---
 
