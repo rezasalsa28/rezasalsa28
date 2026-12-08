@@ -1,44 +1,46 @@
 
+
 <div align="center">
 
-# Hi, I'm Reza Salsabila Ginasti 👋
+<h1>
+  Reza Salsabila Ginasti
+</h1>
 
-### Informatics Management Student
+<h3>
+  Informatics Management Student
+</h3>
 
-Laravel Developer | UI/UX Design | Frontend Development
-
-I enjoy building web applications and creating
-clean, responsive, and user-friendly interfaces.
+<p>
+  Laravel Developer | UI/UX Design | Frontend Development
+</p>
 
 </div>
 
----
-
-## 👩‍💻 About Me
+ About Me
 
 - 🎓 Informatics Management student at Politeknik Negeri Padang
 - 💻 Interested in Web Development and Software Engineering
 - 🎨 Passionate about UI/UX Design and Frontend Development
 - 🌱 Currently improving my skills in Laravel and web technologies
 - 🤝 Enjoy collaborating on projects and learning new things
+- 📍 Location: Indonesia
 
-## 🛠️ Tech Stack
-
-### Languages
+ Tech Stack
+ Languages
 - PHP
 - HTML
 - CSS
 - JavaScript
 - SQL
 
-### Frameworks & Tools
+Frameworks & Tools
 - Laravel
 - MySQL
 - Git & GitHub
 - Visual Studio Code
 - Figma
 
-## 🚀 Featured Projects
+🚀 Featured Projects
 
 ### YN_BAKERY
 A bakery e-commerce web application developed
