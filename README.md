@@ -57,9 +57,6 @@
 ---
 
 
-
----
-
 <div align="center">
   <h3>✨ ─── 📊 GitHub Stats ─── ✨</h3>
   <img src="https://streak-stats.demolab.com?user=rezasalsa28&background=1E1B4B&border=FDBA74&stroke=4338CA&ring=FB923C&fire=FB923C&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FDBA74&sideLabels=E0E7FF&dates=C7D2FE" alt="GitHub Streak" />
