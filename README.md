@@ -25,7 +25,7 @@
 - 🤝 Enjoy collaborating on projects and learning new things
 - 📍 Location: Indonesia
 
- Tech Stack
+### Tech Stack
  Languages
 - PHP
 - HTML
@@ -40,19 +40,19 @@ Frameworks & Tools
 - Visual Studio Code
 - Figma
 
-🚀 Featured Projects
+Featured Projects
 
 ### YN_BAKERY
 A bakery e-commerce web application developed
 using Laravel.
 
-**Technologies:** Laravel, PHP, MySQL, Blade
+**Technologies:** Laravel, PHP, MySQL
 
 ### Biro Jasa Kimura
 A collaborative service management web application
 with role-based dashboards and service request management.
 
-**Technologies:** Laravel, PHP, MySQL, Blade
+**Technologies:** Laravel, PHP, MySQL
 
 ### CampRent
 An outdoor equipment rental management application
@@ -60,20 +60,21 @@ built as a Laravel project.
 
 **Technologies:** Laravel, PHP, MySQL
 
-## 🎯 Career Interests
+## Career Interests
 
 - Frontend Developer
 - UI/UX Designer
 - Laravel Web Developer
 
-## 📫 Connect With Me
+##  Connect With Me
 
+- Email: ezasalsabila25@gmail.com
 - GitHub: [@rezasalsa28](https://github.com/rezasalsa28)
 
 ---
 
 <div align="center">
 
-✨ Learning, building, and growing every day. Enjoy & Living By Code
+✨ Learning, building, and growing every day.
 
 </div>
