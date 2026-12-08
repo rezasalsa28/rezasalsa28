@@ -12,11 +12,11 @@
   <h3>✨ ─── 👨‍💻 About Me ─── ✨</h3>
 </div>
 
-- 🎓 **Education:** Informatics Management Student at Politeknik Negeri Padang
-- 💻 **Focus:** Interested in Laravel and Frontend Development
-- 🎨 **Design:** Interested in UI/UX Design
-- 🌱 **Growth:** Currently improving my web development skills
-- 🤝 **Collaboration:** Open to collaboration and learning opportunities
+ 🎓 **Education:** Informatics Management Student at Politeknik Negeri Padang
+ 💻 **Focus:** Interested in Laravel and Frontend Development
+ 🎨 **Design:** Interested in UI/UX Design
+ 🌱 **Growth:** Currently improving my web development skills
+ 🤝 **Collaboration:** Open to collaboration and learning opportunities
 
 ---
 
