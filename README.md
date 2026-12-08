@@ -1,7 +1,7 @@
 <div align="center">
   <img src="./banner%20git%20reza.png" alt="Reza Salsa Banner" width="100%" />
 
-  <h1>Hi, I'm Reza Salsa 👋</h1>
+  <h1>Hello i'm zaza 👋</h1>
   <h3>Informatics Management Student | Laravel Developer | UI/UX & Frontend Enthusiast</h3>
 
   <!-- Tombol Kontak -->
