@@ -4,20 +4,7 @@
   <h1>Hello i'm zaza 👋</h1>
   <h3>Informatics Management Student | Laravel Developer | UI/UX & Frontend Enthusiast</h3>
 
-  <!-- Tombol Kontak -->
-  <p>
-    <a href="https://github.com/rezasalsa28">
-      <img src="https://img.shields.io/badge/GITHUB-@rezasalsa28-1E1B4B?style=for-the-badge&logo=github&logoColor=FDBA74" />
-    </a>
-    <a href="mailto:ezasalsabila255@gmail.com">
-      <img src="https://img.shields.io/badge/EMAIL-ezasalsabila255@gmail.com-1E1B4B?style=for-the-badge&logo=gmail&logoColor=FDBA74" />
-    </a>
-  </p>
-
-  <p>
-    I'm an Informatics Management student at <b>Politeknik Negeri Padang</b>, interested in building web applications and creating user-friendly digital experiences. I enjoy learning web development, designing interfaces, and collaborating on software projects.
-  </p>
-</div>
+ 
 
 ---
 
