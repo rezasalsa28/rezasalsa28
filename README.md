@@ -3,8 +3,8 @@
 
   <br/><br/>
 
-  <!-- Judul Besar dengan Font Estetik & Gradasi Warna Senada Banner -->
-  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=800&size=36&duration=3000&pause=1000&color=FDBA74&center=true&vCenter=true&width=600&height=65&lines=Hello%2C+I'm+Zaza+%F0%9F%91%8B" alt="Hello, I'm Zaza" />
+  <!-- Judul Besar dengan Animasi Ketik Bergantian -->
+  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=800&size=34&duration=3000&pause=1200&color=FDBA74&center=true&vCenter=true&width=750&height=65&lines=Hello%2C+I'm+Zaza+%F0%9F%91%8B;Learning%2C+building%2C+and+growing+every+day+%E2%9C%A8" alt="Hello, I'm Zaza" />
 
   <h3>Informatics Management Student | Laravel Developer | UI/UX & Frontend Enthusiast</h3>
 </div>
@@ -14,7 +14,6 @@
 <div align="center">
   <h3>✨ ─── 👨‍💻 About Me ─── ✨</h3>
 
-  <!-- Blok Poin di Tengah dengan Perataan Kiri yang Rapi -->
   <table>
     <tr>
       <td align="left">
